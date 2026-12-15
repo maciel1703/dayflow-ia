@@ -1,15 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+  <!-- Google Search Console -->
   <meta name="google-site-verification" content="B-sHXbSVEVbTyia7NcpjT3QgDFUC6Onc1UNKSsckZ6E" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Time Reset by DAYFLOW — Ebook and Workbook</title>
-<meta name="description" content="A practical system to organize your life, master your time, and build better habits. 34-page ebook and printable workbook.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
+
+  <!-- Basic SEO -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>The Time Reset | Daily Productivity Planner & Workbook | DAYFLOW</title>
+
+  <meta name="description" content="Take control of your time with The Time Reset, a practical productivity ebook and printable planner workbook. Organize your day, build better habits, and create a system that works in just 7 days.">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dayflowpage.netlify.app/">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Time Reset | DAYFLOW">
+  <meta property="og:description" content="A practical daily productivity system to organize your time, build better habits, and make every day count.">
+  <meta property="og:url" content="https://dayflowpage.netlify.app/">
+  <meta property="og:site_name" content="DAYFLOW">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Time Reset | DAYFLOW">
+  <meta name="twitter:description" content="Organize your day, improve your habits, and take control of your time with The Time Reset.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Original DAYFLOW CSS -->
+  <style>
   :root {
     --cream: #F7F4EE;
     --beige: #E8E0D2;
@@ -36,13 +62,10 @@
   .rule { width: 56px; height: 3px; background: var(--green); border: 0; margin: 0 0 1.4rem; }
   .navy .rule { background: var(--sage); }
   .intro { font-size: 1.15rem; margin-bottom: 2rem; }
-
   .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 500; text-decoration: none; padding: 1rem 2.2rem; border-radius: 999px; transition: background .2s; }
   .btn:hover { background: var(--green-dark); }
   .navy .btn { background: var(--sage); color: var(--navy); }
   .navy .btn:hover { background: #fff; }
-
-  /* Hero (cover-inspired) */
   .hero { text-align: center; padding: 1.5rem 0 0; overflow: hidden; }
   .brand { font-weight: 600; letter-spacing: .3em; font-size: .85rem; padding-bottom: .6rem; border-bottom: 1px solid var(--green); display: inline-block; margin-bottom: 2.5rem; }
   .hero .kicker { font-size: .75rem; letter-spacing: .22em; text-transform: uppercase; opacity: .7; margin-bottom: .6rem; }
@@ -50,36 +73,26 @@
   .hero .sub { font-family: "Crimson Text", serif; font-style: italic; font-size: clamp(1.25rem, 3vw, 1.6rem); color: var(--green); margin: 0 auto 2rem; }
   .hero .fine { margin: 1rem auto 0; font-size: .92rem; opacity: .75; }
   .arches { display: block; width: min(900px, 100%); margin: 3rem auto 0; height: auto; }
-
-  /* Pattern cards */
   .grid3 { display: grid; gap: 1.1rem; grid-template-columns: repeat(3, 1fr); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
   .card h3 { color: var(--navy); }
   .card p { font-size: .98rem; }
-
-  /* Inside the book */
   .inside { display: grid; gap: 3rem; grid-template-columns: 1fr 1fr; align-items: start; }
   .parts { list-style: none; border-top: 1px solid var(--line); }
   .parts li { display: flex; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
   .parts b { font-family: "Crimson Text", serif; font-size: 1.3rem; font-weight: 600; min-width: 11ch; }
   .parts span { font-size: .98rem; }
-
-  /* Worksheet preview */
   .sheet { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.6rem; color: var(--navy); }
   .sheet h3 { margin-bottom: 1.1rem; }
   .row { display: flex; align-items: center; gap: .9rem; padding: .8rem 0; border-top: 1px solid var(--line); }
   .num { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-weight: 600; font-size: .9rem; }
   .blank { flex: 1; border-bottom: 1px solid var(--line); height: 1.4rem; }
   .box { flex: none; width: 1.2rem; height: 1.2rem; border: 1.5px solid var(--green); border-radius: 4px; }
-
-  /* 7-day challenge (a real sequence) */
   .days { list-style: none; display: grid; gap: .8rem; grid-template-columns: repeat(7, 1fr); margin-top: 2rem; }
   .days li { text-align: center; }
   .days .num { margin: 0 auto .6rem; width: 2.6rem; height: 2.6rem; font-size: 1.05rem; background: var(--sage); color: var(--navy); }
   .days strong { display: block; font-family: "Crimson Text", serif; font-size: 1.25rem; }
   .days span { font-size: .85rem; opacity: .85; line-height: 1.35; display: block; }
-
-  /* Offer */
   .offer { background: var(--sage); }
   .box-offer { background: var(--card); border: 2px solid var(--navy); border-radius: 20px; padding: clamp(2rem, 5vw, 3.2rem); max-width: 680px; margin-inline: auto; text-align: center; }
   .box-offer p { margin-inline: auto; }
@@ -88,15 +101,12 @@
   .box-offer li::before { content: ""; position: absolute; left: 0; top: .6em; width: .75rem; height: .75rem; border-radius: 50%; background: var(--green); }
   .was { text-decoration: line-through; opacity: .55; }
   .price { font-family: "Crimson Text", serif; font-size: clamp(3.6rem, 9vw, 5rem); font-weight: 700; color: var(--green); line-height: 1; margin: .2rem 0 1.4rem; }
-
-  /* FAQ */
   .faq details { border-bottom: 1px solid var(--line); padding: 1.1rem 0; max-width: 760px; }
   .faq summary { cursor: pointer; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
   .faq summary::-webkit-details-marker { display: none; }
   .faq summary::after { content: "+"; color: var(--green); font-size: 1.4rem; line-height: 1; }
   .faq details[open] summary::after { content: "−"; }
   .faq details p { margin-top: .7rem; }
-
   .final { text-align: center; }
   .final h2, .final p { margin-inline: auto; }
   .final p { margin-bottom: 1.8rem; }
@@ -110,9 +120,139 @@
     .days .num { margin: 0; flex: none; }
     .parts li { flex-direction: column; gap: .2rem; }
   }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
-</style>
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+  </style>
 </head>
+
+<head>
+  <!-- Google Search Console -->
+  <meta name="google-site-verification" content="B-sHXbSVEVbTyia7NcpjT3QgDFUC6Onc1UNKSsckZ6E" />
+
+  <!-- Basic SEO -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>The Time Reset | Daily Productivity Planner & Workbook | DAYFLOW</title>
+
+  <meta name="description" content="Take control of your time with The Time Reset, a practical productivity ebook and printable planner workbook. Organize your day, build better habits, and create a system that works in just 7 days.">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dayflowpage.netlify.app/">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Time Reset | DAYFLOW">
+  <meta property="og:description" content="A practical daily productivity system to organize your time, build better habits, and make every day count.">
+  <meta property="og:url" content="https://dayflowpage.netlify.app/">
+  <meta property="og:site_name" content="DAYFLOW">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Time Reset | DAYFLOW">
+  <meta name="twitter:description" content="Organize your day, improve your habits, and take control of your time with The Time Reset.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Original DAYFLOW CSS -->
+  <style>
+  :root {
+    --cream: #F7F4EE;
+    --beige: #E8E0D2;
+    --sage: #DDE6DF;
+    --green: #355B48;
+    --green-dark: #284638;
+    --navy: #243449;
+    --card: #FBF9F5;
+    --line: rgba(36,52,73,.18);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Fira Sans", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.65; color: var(--navy); background: var(--cream); }
+  h1, h2, h3 { font-family: "Crimson Text", Georgia, serif; font-weight: 600; line-height: 1.08; }
+  h1 { font-size: clamp(3.2rem, 9vw, 6rem); font-weight: 700; }
+  h2 { font-size: clamp(2.1rem, 5vw, 3.1rem); margin-bottom: .9rem; }
+  h3 { font-size: 1.5rem; margin-bottom: .4rem; }
+  p { max-width: 62ch; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: min(1040px, 100% - 2.5rem); margin-inline: auto; }
+  section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  .beige { background: var(--beige); }
+  .navy { background: var(--navy); color: var(--cream); }
+  .rule { width: 56px; height: 3px; background: var(--green); border: 0; margin: 0 0 1.4rem; }
+  .navy .rule { background: var(--sage); }
+  .intro { font-size: 1.15rem; margin-bottom: 2rem; }
+  .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 500; text-decoration: none; padding: 1rem 2.2rem; border-radius: 999px; transition: background .2s; }
+  .btn:hover { background: var(--green-dark); }
+  .navy .btn { background: var(--sage); color: var(--navy); }
+  .navy .btn:hover { background: #fff; }
+  .hero { text-align: center; padding: 1.5rem 0 0; overflow: hidden; }
+  .brand { font-weight: 600; letter-spacing: .3em; font-size: .85rem; padding-bottom: .6rem; border-bottom: 1px solid var(--green); display: inline-block; margin-bottom: 2.5rem; }
+  .hero .kicker { font-size: .75rem; letter-spacing: .22em; text-transform: uppercase; opacity: .7; margin-bottom: .6rem; }
+  .hero h1 { margin-bottom: 1.4rem; }
+  .hero .sub { font-family: "Crimson Text", serif; font-style: italic; font-size: clamp(1.25rem, 3vw, 1.6rem); color: var(--green); margin: 0 auto 2rem; }
+  .hero .fine { margin: 1rem auto 0; font-size: .92rem; opacity: .75; }
+  .arches { display: block; width: min(900px, 100%); margin: 3rem auto 0; height: auto; }
+  .grid3 { display: grid; gap: 1.1rem; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
+  .card h3 { color: var(--navy); }
+  .card p { font-size: .98rem; }
+  .inside { display: grid; gap: 3rem; grid-template-columns: 1fr 1fr; align-items: start; }
+  .parts { list-style: none; border-top: 1px solid var(--line); }
+  .parts li { display: flex; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  .parts b { font-family: "Crimson Text", serif; font-size: 1.3rem; font-weight: 600; min-width: 11ch; }
+  .parts span { font-size: .98rem; }
+  .sheet { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.6rem; color: var(--navy); }
+  .sheet h3 { margin-bottom: 1.1rem; }
+  .row { display: flex; align-items: center; gap: .9rem; padding: .8rem 0; border-top: 1px solid var(--line); }
+  .num { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-weight: 600; font-size: .9rem; }
+  .blank { flex: 1; border-bottom: 1px solid var(--line); height: 1.4rem; }
+  .box { flex: none; width: 1.2rem; height: 1.2rem; border: 1.5px solid var(--green); border-radius: 4px; }
+  .days { list-style: none; display: grid; gap: .8rem; grid-template-columns: repeat(7, 1fr); margin-top: 2rem; }
+  .days li { text-align: center; }
+  .days .num { margin: 0 auto .6rem; width: 2.6rem; height: 2.6rem; font-size: 1.05rem; background: var(--sage); color: var(--navy); }
+  .days strong { display: block; font-family: "Crimson Text", serif; font-size: 1.25rem; }
+  .days span { font-size: .85rem; opacity: .85; line-height: 1.35; display: block; }
+  .offer { background: var(--sage); }
+  .box-offer { background: var(--card); border: 2px solid var(--navy); border-radius: 20px; padding: clamp(2rem, 5vw, 3.2rem); max-width: 680px; margin-inline: auto; text-align: center; }
+  .box-offer p { margin-inline: auto; }
+  .box-offer ul { list-style: none; text-align: left; max-width: 420px; margin: 1.5rem auto; display: grid; gap: .6rem; }
+  .box-offer li { padding-left: 1.7rem; position: relative; }
+  .box-offer li::before { content: ""; position: absolute; left: 0; top: .6em; width: .75rem; height: .75rem; border-radius: 50%; background: var(--green); }
+  .was { text-decoration: line-through; opacity: .55; }
+  .price { font-family: "Crimson Text", serif; font-size: clamp(3.6rem, 9vw, 5rem); font-weight: 700; color: var(--green); line-height: 1; margin: .2rem 0 1.4rem; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 1.1rem 0; max-width: 760px; }
+  .faq summary { cursor: pointer; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--green); font-size: 1.4rem; line-height: 1; }
+  .faq details[open] summary::after { content: "−"; }
+  .faq details p { margin-top: .7rem; }
+  .final { text-align: center; }
+  .final h2, .final p { margin-inline: auto; }
+  .final p { margin-bottom: 1.8rem; }
+  footer { background: var(--navy); color: var(--beige); text-align: center; padding: 0 0 2rem; font-size: .9rem; }
+  footer p { margin-inline: auto; font-family: "Crimson Text", serif; font-style: italic; font-size: 1.05rem; }
+
+  @media (max-width: 860px) {
+    .grid3, .inside { grid-template-columns: 1fr; gap: 1.5rem; }
+    .days { grid-template-columns: repeat(2, 1fr); }
+    .days li { text-align: left; display: flex; gap: .8rem; align-items: center; }
+    .days .num { margin: 0; flex: none; }
+    .parts li { flex-direction: column; gap: .2rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+  </style>
+</head>
+
 <body>
 
 <header class="hero">
