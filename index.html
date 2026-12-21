@@ -3,7 +3,6 @@
 
 <head>
 
-
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PF0F51R1Y4"></script>
 <script>
@@ -190,5 +189,17 @@ dialog{margin:auto;border:0;padding:.6rem;width:min(640px,94vw);max-height:92vh}
 
 <dialog onclick="this.close()" aria-label="Page preview"><img alt=""></dialog>
 <script>var d=document.querySelector('dialog');document.querySelectorAll('.shots button').forEach(function(b){b.onclick=function(){var i=b.firstChild;d.firstChild.src=i.src;d.firstChild.alt=i.alt;d.showModal()}})</script>
+
+<script>
+document.getElementById('buy')?.addEventListener('click', function() {
+  gtag('event', 'click_purchase', {
+    currency: 'USD',
+    value: 19,
+    link_url: this.href,
+    product_name: 'The Time Reset'
+  });
+});
+</script>
+
 </body>
 </html>
